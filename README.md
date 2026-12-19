@@ -1,2 +1,2 @@
 # Devirtualization-LLVM-Passes
-Every devirtualization pass may you need
+Every devirtualization pass you may need
